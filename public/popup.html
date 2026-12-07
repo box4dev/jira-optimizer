@@ -4,115 +4,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>__MSG_settingsTitle__</title>
+  <title data-i18n="settingsTitle">Jira Optimizer</title>
   <link rel="stylesheet" href="styles.css">
-
 </head>
 
 <body class="joc-body">
   <div class="joc-popup-container">
 
     <header class="joc-popup-header">
-      <div class="joc-popup-header-title">__MSG_settingsTitle__</div>
+      <div class="joc-popup-header-title" data-i18n="settingsTitle">Jira Optimizer</div>
       <div class="joc-popup-header-right">
-        <span id="joc-reload-message">__MSG_reloadRequired__</span>
-        <div id="joc-icon-settings" class="joc-icon-settings" title="__MSG_optionsPageTitle__"></div>
+        <span class="joc-sunset-badge" data-i18n="sunsetBadge">Discontinued</span>
       </div>
     </header>
 
-    <main class="joc-popup-main">
+    <main class="joc-sunset-popup-main">
+      <div class="joc-sunset-banner">
+        <h2 class="joc-sunset-title" data-i18n="sunsetHeading">Jira Optimizer has been discontinued</h2>
+        <p class="joc-sunset-text" data-i18n="sunsetThanks">
+          Thank you for using Jira Optimizer! We have decided to discontinue development and maintenance of this extension.
+        </p>
+      </div>
 
-      <section class="joc-popup-section">
-        <div class="joc-popup-flex-column">
-          <div class="joc-popup-field">
-            <input type="text" id="idIssue" name="idIssue" placeholder="__MSG_enterIssueIdPlaceholder__" autofocus />
-            <button id="openIssue">__MSG_openIssue__</button>
-          </div>
-          <div id="statusMessage" class="joc-status-message" style="display: none;">
-            <span id="statusMessageText"></span>
-          </div>
-        </div>
-        <!--
-        <div class="joc-popup-section-title">__MSG_searchTicket__</div>
-        <div class="joc-setting-field">
-          <div class="joc-setting-field-left">
-            <label class="joc-setting-label joc-font-weight" for="idIssue">__MSG_issueId__</label>
-          </div>
-          <div class="joc-setting-field-center">
-            <input type="text" id="idIssue" name="idIssue" placeholder="__MSG_enterIssueIdPlaceholder__" autofocus />
-          </div>
-          <div class="joc-setting-field-right">
-            <button id="openIssue">__MSG_openIssue__</button>
-          </div>
-        </div>
-        <div id="statusMessage" class="joc-status-message" style="display: none;">
-          <span id="statusMessageText"></span>
-        </div>
-        -->
-      </section>
+      <ul class="joc-sunset-reasons">
+        <li>
+          <strong data-i18n="sunsetReasonNativeTitle">Native Jira features:</strong>
+          <span data-i18n="sunsetReasonNativeDesc">Atlassian natively integrated our core features, including collapsing the right panel and viewing linked tickets.</span>
+        </li>
+        <li>
+          <strong data-i18n="sunsetReasonFrontendTitle">Frontend architecture changes:</strong>
+          <span data-i18n="sunsetReasonFrontendDesc">Ongoing layout and component changes in Jira broke modal and image expansion, making maintenance unsustainable.</span>
+        </li>
+      </ul>
 
-      <section class="joc-popup-section">
-        <div class="joc-popup-section-title">__MSG_globalSettings__</div>
-        <div class="joc-popup-item">
-          <span class="joc-setting-label">__MSG_enableFeatures__</span>
-          <label class="joc-toggle-switch">
-            <input type="checkbox" id="toggle-enableAll">
-            <span class="joc-toggle-slider"></span>
-          </label>
-        </div>
-      </section>
+      <p class="joc-sunset-uninstall" data-i18n="sunsetUninstallNotice">
+        This extension will no longer receive updates and no longer modifies Jira pages. We recommend uninstalling it from your browser.
+      </p>
 
-      <section class="joc-popup-section">
-        <div class="joc-popup-section-title">__MSG_features__</div>
-
-        <div class="joc-popup-item">
-          <span class="joc-setting-label">__MSG_collapseRightPanel__</span>
-          <label class="joc-toggle-switch">
-            <input type="checkbox" id="toggle-collapseRightPanel">
-            <span class="joc-toggle-slider"></span>
-          </label>
-        </div>
-
-        <div class="joc-popup-item">
-          <span class="joc-setting-label">__MSG_expandCreateModal__</span>
-          <label class="joc-toggle-switch">
-            <input type="checkbox" id="toggle-expandCreateModal">
-            <span class="joc-toggle-slider"></span>
-          </label>
-        </div>
-
-        <div class="joc-popup-item">
-          <span class="joc-setting-label">__MSG_viewLinkedTickets__</span>
-          <label class="joc-toggle-switch">
-            <input type="checkbox" id="toggle-viewLinkedTickets">
-            <span class="joc-toggle-slider"></span>
-          </label>
-        </div>
-
-        <div class="joc-popup-item">
-          <span class="joc-setting-label">__MSG_expandImages__</span>
-          <label class="joc-toggle-switch">
-            <input type="checkbox" id="toggle-expandImages">
-            <span class="joc-toggle-slider"></span>
-          </label>
-        </div>
-      </section>
+      <div class="joc-sunset-actions">
+        <button id="openSunsetPage" class="joc-sunset-btn" type="button" data-i18n="sunsetLearnMore">
+          Read full notice
+        </button>
+      </div>
     </main>
 
     <footer class="joc-popup-footer">
       <div class="joc-footer-left">
-        <a href="https://storypoints.box4.dev/" target="_blank" class="joc-img-link" title="Planning Poker">
+        <a href="https://storypoints.box4.dev/" target="_blank" rel="noopener noreferrer" class="joc-img-link" title="Planning Poker">
           <img src="icons/card.svg" alt="Planning Poker" class="joc-footer-icon joc-filter-icon">
         </a>
-        <a href="https://box4.dev" target="_blank" class="joc-img-link" title="box4.dev">
+        <a href="https://box4.dev" target="_blank" rel="noopener noreferrer" class="joc-img-link" title="box4.dev">
           <img src="icons/box4dev.svg" alt="Box4Dev" class="joc-footer-icon">
         </a>
       </div>
       <div class="joc-footer-center"></div>
       <div class="joc-footer-right">
-        <a href="https://chromewebstore.google.com/detail/occanfpdiglllenbekgbnhijeoincilf/reviews" target="_blank"
-          class="joc-img-link">
-          <div class="joc-icon-star"></div>
+        <a href="https://github.com/box4dev/jira-optimizer" target="_blank" rel="noopener noreferrer" class="joc-sunset-footer-link">
+          GitHub
         </a>
       </div>
     </footer>

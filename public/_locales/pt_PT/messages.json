@@ -1,6 +1,6 @@
 {
   "extDesc": {
-    "message": "Jira. Adiciona botões para Recolher Painel Direito, Expandir Modal de Criação, Expandir Imagens e Visualizar Tickets Vinculados.",
+    "message": "[Descontinuada] O Otimizador Jira não recebe mais atualizações pois o Jira incorporou os recursos principais e alterou seu frontend.",
     "description": "Descrição da extensão"
   },
   "extName": {
@@ -208,5 +208,61 @@
   "themeHelpText": {
     "message": "Escolha o seu tema preferido. 'Dispositivo' seguirá automaticamente a preferência de modo claro/escuro do seu sistema.",
     "description": "Texto de ajuda para a seleção de tema"
+  },
+  "sunsetBadge": {
+    "message": "Descontinuada",
+    "description": "Sunset notice message"
+  },
+  "sunsetHeading": {
+    "message": "Jira Optimizer foi descontinuado",
+    "description": "Sunset notice message"
+  },
+  "sunsetThanks": {
+    "message": "Obrigado por utilizar o Jira Optimizer! Decidimos encerrar o desenvolvimento e a manutenção desta extensão.",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonsTitle": {
+    "message": "Por que estamos encerrando?",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonNativeTitle": {
+    "message": "Funcionalidades nativas no Jira:",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonNativeDesc": {
+    "message": "A Atlassian incorporou nativamente nossas principais funcionalidades, como recolher o painel lateral direito e visualizar tickets vinculados.",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonFrontendTitle": {
+    "message": "Mudanças no frontend do Jira:",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonFrontendDesc": {
+    "message": "Atualizações contínuas no layout e nos componentes do Jira quebraram a expansão de modais e imagens, tornando a manutenção inviável.",
+    "description": "Sunset notice message"
+  },
+  "sunsetUninstallNotice": {
+    "message": "Esta extensão não receberá mais atualizações e não modifica mais as páginas do Jira. Recomendamos desinstalá-la do seu navegador.",
+    "description": "Sunset notice message"
+  },
+  "sunsetUninstallHowTo": {
+    "message": "Clique com o botão direito no ícone da extensão na barra do navegador e selecione Remover.",
+    "description": "Sunset notice message"
+  },
+  "sunsetLearnMore": {
+    "message": "Ler aviso completo",
+    "description": "Sunset notice message"
+  },
+  "sunsetExploreProjects": {
+    "message": "Conheça nossos outros projetos ativos:",
+    "description": "Sunset notice message"
+  },
+  "sunsetPlanningPoker": {
+    "message": "Planning Poker (storypoints.box4.dev)",
+    "description": "Sunset notice message"
+  },
+  "sunsetBox4Dev": {
+    "message": "Mais projetos em box4.dev",
+    "description": "Sunset notice message"
   }
 }

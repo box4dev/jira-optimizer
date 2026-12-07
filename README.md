@@ -1,6 +1,16 @@
 # Jira Optimizer Extension
 
-Chrome and Firefox extension that enhances Jira Cloud and Server with expandable modals, linked issue viewing, and image expansion.
+> [!WARNING]
+> **Project Discontinued (Archived)**
+>
+> Jira Optimizer is no longer actively maintained and will not receive further updates.
+>
+> - **Native Jira features:** Atlassian natively integrated core features originally provided by this extension (collapsing the right panel and viewing linked tickets).
+> - **Frontend changes:** Ongoing layout and component changes in Jira Cloud broke modal and image expansion, making continued maintenance unsustainable.
+>
+> Version `1.4.0` is the final sunset release. It disables all page scripts and displays a discontinuation notice advising users to uninstall the extension.
+
+Chrome and Firefox extension that previously enhanced Jira Cloud and Server with expandable modals, linked issue viewing, and image expansion.
 
 View on [Chrome Web Store](https://chromewebstore.google.com/detail/occanfpdiglllenbekgbnhijeoincilf) | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/jira-optimizer/).
 

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="sunsetHeading">Jira Optimizer has been discontinued</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="joc-body joc-sunset-page-body">
+  <div class="joc-sunset-card">
+    <header class="joc-sunset-card-header">
+      <img src="icons/icon64.png" alt="Jira Optimizer" class="joc-sunset-logo">
+      <div>
+        <span class="joc-sunset-badge" data-i18n="sunsetBadge">Discontinued</span>
+        <h1 class="joc-sunset-page-title" data-i18n="sunsetHeading">Jira Optimizer has been discontinued</h1>
+      </div>
+    </header>
+
+    <main class="joc-sunset-card-main">
+      <p class="joc-sunset-lead" data-i18n="sunsetThanks">
+        Thank you for using Jira Optimizer! We have decided to discontinue development and maintenance of this extension.
+      </p>
+
+      <h2 class="joc-sunset-section-heading" data-i18n="sunsetReasonsTitle">Why is this happening?</h2>
+      <ul class="joc-sunset-reasons joc-sunset-reasons-lg">
+        <li>
+          <strong data-i18n="sunsetReasonNativeTitle">Native Jira features:</strong>
+          <span data-i18n="sunsetReasonNativeDesc">Atlassian natively integrated our core features, including collapsing the right panel and viewing linked tickets.</span>
+        </li>
+        <li>
+          <strong data-i18n="sunsetReasonFrontendTitle">Frontend architecture changes:</strong>
+          <span data-i18n="sunsetReasonFrontendDesc">Ongoing layout and component changes in Jira broke modal and image expansion, making maintenance unsustainable.</span>
+        </li>
+      </ul>
+
+      <div class="joc-sunset-callout">
+        <p data-i18n="sunsetUninstallNotice">
+          This extension will no longer receive updates and no longer modifies Jira pages. We recommend uninstalling it from your browser.
+        </p>
+        <p class="joc-sunset-howto" data-i18n="sunsetUninstallHowTo">
+          Right-click the extension icon in your browser toolbar and select Remove.
+        </p>
+      </div>
+
+      <section class="joc-sunset-projects">
+        <h2 class="joc-sunset-section-heading" data-i18n="sunsetExploreProjects">Explore our other active projects:</h2>
+        <div class="joc-sunset-links">
+          <a href="https://storypoints.box4.dev/" target="_blank" rel="noopener noreferrer" class="joc-sunset-project-link">
+            <img src="icons/card.svg" alt="" class="joc-footer-icon joc-filter-icon">
+            <span data-i18n="sunsetPlanningPoker">Planning Poker (storypoints.box4.dev)</span>
+          </a>
+          <a href="https://box4.dev" target="_blank" rel="noopener noreferrer" class="joc-sunset-project-link">
+            <img src="icons/box4dev.svg" alt="" class="joc-footer-icon">
+            <span data-i18n="sunsetBox4Dev">More projects at box4.dev</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="joc-sunset-card-footer">
+      <span>Jira Optimizer v1.4.0 &middot; <a href="https://github.com/box4dev/jira-optimizer" target="_blank" rel="noopener noreferrer" class="joc-sunset-footer-link">GitHub</a></span>
+    </footer>
+  </div>
+  <script src="sunset.js"></script>
+</body>
+
+</html>

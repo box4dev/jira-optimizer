@@ -16,10 +16,9 @@ const createConfig = (browser) => {
       filename: '[name].js',
     },
     entry: {
-      contentScript: PATHS.src + '/contentScript.js',
       background: PATHS.src + '/background.js',
       popup: [PATHS.src + '/themeManager.js', PATHS.public + '/popup.js'],
-      options: [PATHS.src + '/themeManager.js', PATHS.public + '/options.js'],
+      sunset: [PATHS.src + '/themeManager.js', PATHS.public + '/sunset.js'],
     },
     plugins: [
       // Copy and modify manifest.json according to the environment

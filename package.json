@@ -1,7 +1,7 @@
 {
   "name": "jira-optimizer-extension",
-  "version": "1.3.2",
-  "description": "Adds buttons to expand the workspace and images, collapse the right pane and modal to view related issues.",
+  "version": "1.4.0",
+  "description": "[Discontinued] Jira Optimizer extension - sunset release notifying users of discontinuation.",
   "private": true,
   "scripts": {
     "watch": "node ./node_modules/webpack/bin/webpack.js --mode=development --watch --config config/webpack.config.js",

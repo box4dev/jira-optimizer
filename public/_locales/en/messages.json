@@ -1,6 +1,6 @@
 {
   "extDesc": {
-    "message": "Jira. Adds buttons to Collapse Right Panel, Expand Create Modal, Expand Images, and View Linked Tickets.",
+    "message": "[Discontinued] Jira Optimizer is no longer maintained because Jira natively added core features and changed its frontend.",
     "description": "Extension description"
   },
   "extName": {
@@ -208,5 +208,61 @@
   "themeHelpText": {
     "message": "Choose your preferred theme. 'Device' will automatically follow your system's dark/light mode preference.",
     "description": "Help text for theme selection"
+  },
+  "sunsetBadge": {
+    "message": "Discontinued",
+    "description": "Sunset notice message"
+  },
+  "sunsetHeading": {
+    "message": "Jira Optimizer has been discontinued",
+    "description": "Sunset notice message"
+  },
+  "sunsetThanks": {
+    "message": "Thank you for using Jira Optimizer! We have decided to discontinue development and maintenance of this extension.",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonsTitle": {
+    "message": "Why is this happening?",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonNativeTitle": {
+    "message": "Native Jira features:",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonNativeDesc": {
+    "message": "Atlassian natively integrated our core features, including collapsing the right panel and viewing linked tickets.",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonFrontendTitle": {
+    "message": "Frontend architecture changes:",
+    "description": "Sunset notice message"
+  },
+  "sunsetReasonFrontendDesc": {
+    "message": "Ongoing layout and component changes in Jira broke modal and image expansion, making maintenance unsustainable.",
+    "description": "Sunset notice message"
+  },
+  "sunsetUninstallNotice": {
+    "message": "This extension will no longer receive updates and no longer modifies Jira pages. We recommend uninstalling it from your browser.",
+    "description": "Sunset notice message"
+  },
+  "sunsetUninstallHowTo": {
+    "message": "Right-click the extension icon in your browser toolbar and select Remove.",
+    "description": "Sunset notice message"
+  },
+  "sunsetLearnMore": {
+    "message": "Read full notice",
+    "description": "Sunset notice message"
+  },
+  "sunsetExploreProjects": {
+    "message": "Explore our other active projects:",
+    "description": "Sunset notice message"
+  },
+  "sunsetPlanningPoker": {
+    "message": "Planning Poker (storypoints.box4.dev)",
+    "description": "Sunset notice message"
+  },
+  "sunsetBox4Dev": {
+    "message": "More projects at box4.dev",
+    "description": "Sunset notice message"
   }
 }

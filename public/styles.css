@@ -1170,3 +1170,217 @@ input:checked+.joc-toggle-slider:before {
     opacity: 1
   }
 }
+
+
+/* --- Sunset / Discontinuation Notice --- */
+.joc-sunset-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--joc-error-color);
+  background-color: var(--joc-error-bg);
+  border: 1px solid var(--joc-error-border);
+}
+
+.joc-sunset-popup-main {
+  padding: 16px;
+  color: var(--joc-text-color);
+}
+
+.joc-sunset-banner {
+  padding: 12px;
+  border-radius: 6px;
+  background-color: var(--joc-info-bg);
+  border: 1px solid var(--joc-info-border);
+  margin-bottom: 12px;
+}
+
+.joc-sunset-title {
+  margin: 0 0 6px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--joc-text-color);
+}
+
+.joc-sunset-text {
+  margin: 0;
+  font-size: 13px;
+  color: var(--joc-text-color);
+}
+
+.joc-sunset-reasons {
+  margin: 0 0 12px 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: var(--joc-text-color);
+}
+
+.joc-sunset-reasons li {
+  margin-bottom: 6px;
+}
+
+.joc-sunset-reasons-lg {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.joc-sunset-reasons-lg li {
+  margin-bottom: 10px;
+}
+
+.joc-sunset-uninstall {
+  margin: 0 0 14px 0;
+  font-size: 13px;
+  color: var(--joc-section-title);
+}
+
+.joc-sunset-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.joc-sunset-btn {
+  padding: 7px 14px;
+  background-color: var(--joc-button-bg);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.joc-sunset-btn:hover {
+  background-color: var(--joc-button-hover);
+}
+
+.joc-sunset-footer-link {
+  color: var(--joc-footer-text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.joc-sunset-footer-link:hover {
+  color: var(--joc-footer-hover);
+  text-decoration: underline;
+}
+
+.joc-sunset-page-body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: var(--joc-header-bg);
+  color: var(--joc-text-color);
+}
+
+.joc-sunset-card {
+  width: 100%;
+  max-width: 620px;
+  background-color: var(--joc-bg-color);
+  border: 1px solid var(--joc-border-color);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(9, 30, 66, 0.08);
+}
+
+.joc-sunset-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background-color: var(--joc-header-bg);
+  border-bottom: 1px solid var(--joc-border-color);
+}
+
+.joc-sunset-logo {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.joc-sunset-page-title {
+  margin: 6px 0 0 0;
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--joc-text-color);
+}
+
+.joc-sunset-card-main {
+  padding: 24px;
+}
+
+.joc-sunset-lead {
+  margin: 0 0 20px 0;
+  font-size: 15px;
+  color: var(--joc-text-color);
+}
+
+.joc-sunset-section-heading {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--joc-section-title);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.joc-sunset-callout {
+  padding: 14px 16px;
+  border-radius: 6px;
+  background-color: var(--joc-info-bg);
+  border: 1px solid var(--joc-info-border);
+  margin-bottom: 24px;
+}
+
+.joc-sunset-callout p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--joc-text-color);
+}
+
+.joc-sunset-howto {
+  margin-top: 8px !important;
+  font-size: 13px !important;
+  color: var(--joc-section-title) !important;
+}
+
+.joc-sunset-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.joc-sunset-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--joc-border-color);
+  background-color: var(--joc-header-bg);
+  color: var(--joc-text-color);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.joc-sunset-project-link:hover {
+  border-color: var(--joc-button-bg);
+}
+
+.joc-sunset-card-footer {
+  padding: 14px 24px;
+  border-top: 1px solid var(--joc-border-color);
+  background-color: var(--joc-footer-bg);
+  font-size: 12px;
+  color: var(--joc-footer-text);
+  text-align: right;
+}
